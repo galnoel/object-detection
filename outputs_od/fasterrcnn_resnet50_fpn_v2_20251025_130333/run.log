@@ -1,0 +1,40 @@
+2025-10-25 13:03:33,068 - INFO - Configuration loaded and logging set up.
+2025-10-25 13:03:33,069 - INFO - All outputs for this run will be saved in: outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333
+2025-10-25 13:03:33,087 - INFO - Using device: cuda
+2025-10-25 13:03:33,088 - INFO - Starting data preparation...
+2025-10-25 13:03:33,088 - INFO - Class map created: {'__background__': 0, 'apple': 1, 'banana': 2, 'orange': 3}
+2025-10-25 13:03:33,090 - INFO - Loaded 210 training images and 28 validation images.
+2025-10-25 13:03:33,090 - INFO - Data preparation complete. Found 4 classes.
+2025-10-25 13:03:33,091 - INFO - Initializing model: fasterrcnn_resnet50_fpn_v2
+2025-10-25 13:03:33,570 - INFO - Model 'fasterrcnn_resnet50_fpn_v2' initialized and moved to 'cuda'.
+2025-10-25 13:03:33,572 - INFO - Using AdamW optimizer with learning rate: 0.005
+2025-10-25 13:03:33,572 - INFO - Using CosineAnnealingLR scheduler.
+2025-10-25 13:03:33,572 - INFO - Starting training for 10 epochs...
+2025-10-25 13:04:24,532 - INFO - Epoch: 01 | Train Loss: 14.9255 | Test Loss: 16.3041 | LR: 0.004878
+2025-10-25 13:04:24,725 - INFO - Model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333\best_model.pth
+2025-10-25 13:04:24,725 - INFO - New best model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333/best_model.pth (Test Loss: 16.3041)
+2025-10-25 13:05:16,661 - INFO - Epoch: 02 | Train Loss: 13.7721 | Test Loss: 14.5986 | LR: 0.004523
+2025-10-25 13:05:16,866 - INFO - Model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333\best_model.pth
+2025-10-25 13:05:16,866 - INFO - New best model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333/best_model.pth (Test Loss: 14.5986)
+2025-10-25 13:06:09,491 - INFO - Epoch: 03 | Train Loss: 13.2380 | Test Loss: 14.1948 | LR: 0.003969
+2025-10-25 13:06:09,695 - INFO - Model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333\best_model.pth
+2025-10-25 13:06:09,695 - INFO - New best model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333/best_model.pth (Test Loss: 14.1948)
+2025-10-25 13:07:02,212 - INFO - Epoch: 04 | Train Loss: 10.7974 | Test Loss: 13.5061 | LR: 0.003273
+2025-10-25 13:07:02,420 - INFO - Model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333\best_model.pth
+2025-10-25 13:07:02,421 - INFO - New best model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333/best_model.pth (Test Loss: 13.5061)
+2025-10-25 13:07:56,600 - INFO - Epoch: 05 | Train Loss: 10.6861 | Test Loss: 14.9553 | LR: 0.002500
+2025-10-25 13:08:53,567 - INFO - Epoch: 06 | Train Loss: 10.3706 | Test Loss: 15.2479 | LR: 0.001727
+2025-10-25 13:09:50,439 - INFO - Epoch: 07 | Train Loss: 10.2248 | Test Loss: 13.8892 | LR: 0.001031
+2025-10-25 13:10:46,878 - INFO - Epoch: 08 | Train Loss: 10.9056 | Test Loss: 14.0696 | LR: 0.000477
+2025-10-25 13:11:41,602 - INFO - Epoch: 09 | Train Loss: 10.5795 | Test Loss: 13.7011 | LR: 0.000122
+2025-10-25 13:12:35,133 - INFO - Epoch: 10 | Train Loss: 10.2657 | Test Loss: 13.4804 | LR: 0.000000
+2025-10-25 13:12:35,344 - INFO - Model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333\best_model.pth
+2025-10-25 13:12:35,345 - INFO - New best model saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333/best_model.pth (Test Loss: 13.4804)
+2025-10-25 13:12:35,349 - INFO - Training process finished.
+2025-10-25 13:12:35,350 - INFO - Report saved to outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333\results_report.pkl
+2025-10-25 13:12:35,912 - INFO - Training loss curves plot saved to: outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333/loss_curves.png
+2025-10-25 13:12:35,912 - INFO - ==================================================
+2025-10-25 13:12:35,912 - INFO - PIPELINE EXECUTION COMPLETE
+2025-10-25 13:12:35,913 - INFO - Total duration: 9 minutes and 2 seconds.
+2025-10-25 13:12:35,913 - INFO - All artifacts for the run are saved in: outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_130333
+2025-10-25 13:12:35,915 - INFO - ==================================================

@@ -1,0 +1,12 @@
+2025-10-25 12:55:25,493 - INFO - Configuration loaded and logging set up.
+2025-10-25 12:55:25,494 - INFO - All outputs for this run will be saved in: outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_125525
+2025-10-25 12:55:25,512 - INFO - Using device: cuda
+2025-10-25 12:55:25,513 - INFO - Starting data preparation...
+2025-10-25 12:55:25,515 - INFO - Class map created: {'__background__': 0, 'apple': 1, 'banana': 2, 'orange': 3}
+2025-10-25 12:55:25,528 - INFO - Loaded 210 training images and 28 validation images.
+2025-10-25 12:55:25,529 - INFO - Data preparation complete. Found 4 classes.
+2025-10-25 12:55:25,531 - INFO - Initializing model: fasterrcnn_resnet50_fpn_v2
+2025-10-25 12:55:26,016 - INFO - Model 'fasterrcnn_resnet50_fpn_v2' initialized and moved to 'cuda'.
+2025-10-25 12:55:26,019 - INFO - Using AdamW optimizer with learning rate: 0.005
+2025-10-25 12:55:26,020 - INFO - Using CosineAnnealingLR scheduler.
+2025-10-25 12:55:26,020 - INFO - Starting training for 10 epochs...

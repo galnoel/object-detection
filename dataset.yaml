@@ -1,0 +1,14 @@
+# dataset.yaml
+# Paths are relative to this yaml file's location
+
+train: D:/gemastik/data_clean/detection-fruit/yolo/train/images
+val: D:/gemastik/data_clean/detection-fruit/yolo/val/images
+test: D:/gemastik/data_clean/detection-fruit/yolo/test/images
+# test: (optional) path to test images
+
+# Number of classes
+nc: 3
+
+# Class names
+# names: ['apple', 'banana', 'orange']
+names: ['apple', 'banana', 'orange']

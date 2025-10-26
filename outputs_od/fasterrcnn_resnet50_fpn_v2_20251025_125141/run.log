@@ -1,0 +1,5 @@
+2025-10-25 12:51:41,513 - INFO - Configuration loaded and logging set up.
+2025-10-25 12:51:41,516 - INFO - All outputs for this run will be saved in: outputs_od\fasterrcnn_resnet50_fpn_v2_20251025_125141
+2025-10-25 12:51:41,549 - INFO - Using device: cuda
+2025-10-25 12:51:41,549 - INFO - Starting data preparation...
+2025-10-25 12:51:41,549 - INFO - Class map created: {'__background__': 0, 'apple': 1, 'banana': 2, 'orange': 3}

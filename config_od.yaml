@@ -1,0 +1,61 @@
+# config_od.yaml
+data:
+  images_dir: data_od/images # Path to all images
+  annotations_dir: data_od/annotations # Path to all .xml annotations
+  train_dir: data_processed_od/train # Output dir for training images/annots
+  test_dir: data_processed_od/test   # Output dir for validation images/annots
+  test_split_ratio: 0.2
+  # IMPORTANT: The first class must be '__background__'
+  class_names: 
+    - "__background__"
+    - "apple"
+    - "banana"
+    - "orange"
+  annotation_format: coco # Can be 'yolo', 'coco', or 'voc'
+
+  annotations_dir: data_od/annotations_yolo # Directory for 'yolo' or 'voc'
+  coco_annotation_file: data_od/coco_annotations.json # File for 'coco'
+
+  # NEW: Point to the base directory containing your train/val/test folders
+  base_dir: D:/gemastik/data_clean/detection-fruit/coco # The folder shown in your screenshot
+
+  # NEW: Specify the annotation files for each split
+  train_annot_file: annotations_train.json
+  val_annot_file: annotations_val.json
+  test_annot_file: annotations_test.json # For final evaluation
+  # --- Data config for ultralytics (expects a dataset.yaml) ---
+  yolo_dataset_yaml: fruit_dataset/dataset.yaml
+
+model_params:
+  name: fasterrcnn_resnet50_fpn_v2
+  local_weights_dir: pretrained_models_od # Separate folder for detection models
+  torchvision_model_name: fasterrcnn_resnet50_fpn_v2
+  yolo_model_name: yolov8n.pt # e.g., yolov8n.pt, yolov8s.pt, etc.
+
+data_params:
+  image_size: 224 # Note: Some models have fixed sizes, but transforms will handle this
+  batch_size: 4 # Use a smaller batch size for detection models, they are memory-intensive
+  num_workers: 4
+
+train_params:
+  epochs: 30
+  # Fine-tuning is more complex in OD; we'll start by just training the head.
+  # finetune_epochs: 5
+  learning_rate: 0.001 # OD models can often use a slightly higher LR with schedulers
+  optimizer: AdamW
+  scheduler:
+    name: CosineAnnealingLR
+    params:
+      T_max: 10
+
+outputs:
+  base_dir: outputs_od
+  log_file: '{run_folder}/run.log'
+  model_path: '{run_folder}/best_model.pth'
+  report_path: '{run_folder}/results_report.pkl'
+  training_curves_plot_path: '{run_folder}/loss_curves.png'
+  # Evaluation metrics are different, no confusion matrix
+  evaluation_report: '{run_folder}/evaluation_report.txt'
+
+
+framework: "torchvision"
